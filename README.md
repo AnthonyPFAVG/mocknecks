@@ -31,5 +31,3 @@ Repeat step 3 for each player you want to wear it.
 - **Change the design.** Close SMB4, edit the style, then click **Save style** and **Apply styles** again.
 - **Remove it from one player.** In that player’s **Body** tab, set **Mock Neck** to **Off**.
 - **Turn off the whole mod.** Close SMB4 and click **Disable** in the desktop editor to restore the previous game files.
-
-[Source code](uniform_modding/team_mock_neck) · [Build instructions](BUILD.md) · [File checksums](SHA256SUMS.txt)
