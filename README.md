@@ -1,3 +1,6 @@
+# Video Demonstration
+https://www.youtube.com/watch?v=94meZRf8tmk
+
 # SMB4 Team Mock Neck
 
 Pick a collar color and optional logo for a team, then choose which players wear it. You’ll need Windows and Super Mega Baseball 4 installed through Steam. This version supports Steam build `17068112`.
