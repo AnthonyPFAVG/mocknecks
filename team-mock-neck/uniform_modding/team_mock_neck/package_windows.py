@@ -44,6 +44,10 @@ def package(output, *, runtime_dll=None):
             source = runtime_dll if runtime_dll is not None and destination.name == "team-runtime.dll" else WORKSPACE / relative
             shutil.copyfile(source, destination)
         shutil.copyfile(HERE / "QUICK_START.md", app / "README.md")
+        license_path = HERE / "LICENSE"
+        if not license_path.is_file():
+            license_path = WORKSPACE / "LICENSE"
+        shutil.copyfile(license_path, app / "LICENSE")
         for filename in ("pythonw.exe", f"{version}.dll", "python3.dll",
                          "vcruntime140.dll", "vcruntime140_1.dll", "LICENSE.txt"):
             shutil.copyfile(python / filename, runtime / filename)

@@ -33,3 +33,7 @@ Repeat step 3 for each player you want to wear it.
 - **Turn off the whole mod.** Close SMB4 and click **Disable** in the desktop editor to restore the previous game files.
 
 [Source code](uniform_modding/team_mock_neck) · [Build instructions](BUILD.md) · [File checksums](SHA256SUMS.txt)
+
+## License
+
+Team Mock Neck is available under the [MIT License](LICENSE). The bundled runtime has its own license notices in the `runtime` folder.

@@ -11,3 +11,7 @@ To revert, close SMB4 and click **Disable**. This restores the previous index an
 Team GUIDs and saved source links determine which style applies. An assignment for **This copy** takes precedence over a linked style. Imported teams without a saved link can share a style by selecting their entries together. Teams without an assignment use their stock appearance.
 
 The color box shows the chosen fabric color and PNG. In-game lighting affects apparent brightness. The game log for this variant is `%TEMP%\SMB4-Team-Mock-Neck.log`.
+
+## License
+
+Team Mock Neck is available under the [MIT License](LICENSE). The bundled runtime has its own license notices in the `runtime` folder.
